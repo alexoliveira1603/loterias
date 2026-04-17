@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador Loterias Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Simulador Loterias</h1>
+        
+        <div class="seletor-loteria">
+            <button onclick="mudarLoteria('megasena', 6, 60)" id="btn-mega" class="active">Mega-Sena</button>
+            <button onclick="mudarLoteria('lotofacil', 15, 25)" id="btn-loto">Lotofácil</button>
+        </div>
+
+        <div class="card">
+            <h3 id="titulo-aposta">Sua Aposta</h3>
+            <div id="campos-aposta" class="grid-inputs"></div>
+
+            <div class="controles">
+                <button class="btn btn-conferir" onclick="conferirAposta()">Conferir Oficial</button>
+                <button class="btn btn-simular" onclick="gerarAleatorio()">Simular Jogo</button>
+                <button class="btn btn-salvar" onclick="salvarFavorito()">⭐ Salvar</button>
+            </div>
+        </div>
+
+        <div id="resultado" class="resultado-area">
+            <p>Selecione os números e clique em conferir.</p>
+        </div>
+
+        <div class="card">
+            <h3>⭐ Meus Favoritos</h3>
+            <div id="lista-favoritos"></div>
+            <button class="btn btn-limpar" onclick="limparFavoritos()">Limpar Lista</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
